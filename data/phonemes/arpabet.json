@@ -1,0 +1,53 @@
+{
+  "version": "1.0.0",
+  "alphabet": "ARPAbet",
+  "phonemes": {
+    "AA": { "type": "vowel", "voiced": true, "durationMs": 125, "f1": 730, "f2": 1090, "f3": 2440, "bw1": 90, "bw2": 110, "bw3": 170, "gain": 1.0 },
+    "AE": { "type": "vowel", "voiced": true, "durationMs": 130, "f1": 660, "f2": 1720, "f3": 2410, "bw1": 85, "bw2": 115, "bw3": 170, "gain": 1.0 },
+    "AH": { "type": "vowel", "voiced": true, "durationMs": 95,  "f1": 520, "f2": 1190, "f3": 2390, "bw1": 80, "bw2": 110, "bw3": 160, "gain": 0.92 },
+    "AO": { "type": "vowel", "voiced": true, "durationMs": 125, "f1": 570, "f2": 840,  "f3": 2410, "bw1": 85, "bw2": 105, "bw3": 165, "gain": 0.98 },
+    "AW": { "type": "diphthong", "voiced": true, "durationMs": 155, "f1": 710, "f2": 1180, "f3": 2440, "f1End": 440, "f2End": 1020, "f3End": 2240, "bw1": 85, "bw2": 110, "bw3": 165, "gain": 0.98 },
+    "AY": { "type": "diphthong", "voiced": true, "durationMs": 155, "f1": 710, "f2": 1240, "f3": 2440, "f1End": 390, "f2End": 1990, "f3End": 2550, "bw1": 85, "bw2": 110, "bw3": 165, "gain": 0.98 },
+    "EH": { "type": "vowel", "voiced": true, "durationMs": 110, "f1": 530, "f2": 1840, "f3": 2480, "bw1": 80, "bw2": 115, "bw3": 165, "gain": 0.96 },
+    "ER": { "type": "vowel", "voiced": true, "durationMs": 120, "f1": 490, "f2": 1350, "f3": 1690, "bw1": 80, "bw2": 115, "bw3": 150, "gain": 0.92 },
+    "EY": { "type": "diphthong", "voiced": true, "durationMs": 145, "f1": 480, "f2": 1950, "f3": 2520, "f1End": 330, "f2End": 2200, "f3End": 2700, "bw1": 75, "bw2": 110, "bw3": 165, "gain": 0.96 },
+    "IH": { "type": "vowel", "voiced": true, "durationMs": 90,  "f1": 390, "f2": 1990, "f3": 2550, "bw1": 75, "bw2": 110, "bw3": 165, "gain": 0.93 },
+    "IY": { "type": "vowel", "voiced": true, "durationMs": 115, "f1": 270, "f2": 2290, "f3": 3010, "bw1": 65, "bw2": 100, "bw3": 170, "gain": 0.92 },
+    "OW": { "type": "diphthong", "voiced": true, "durationMs": 145, "f1": 500, "f2": 900,  "f3": 2380, "f1End": 340, "f2End": 850,  "f3End": 2260, "bw1": 80, "bw2": 100, "bw3": 160, "gain": 0.95 },
+    "OY": { "type": "diphthong", "voiced": true, "durationMs": 155, "f1": 550, "f2": 860,  "f3": 2400, "f1End": 370, "f2End": 2050, "f3End": 2600, "bw1": 80, "bw2": 105, "bw3": 165, "gain": 0.96 },
+    "UH": { "type": "vowel", "voiced": true, "durationMs": 95,  "f1": 440, "f2": 1020, "f3": 2240, "bw1": 80, "bw2": 105, "bw3": 160, "gain": 0.92 },
+    "UW": { "type": "vowel", "voiced": true, "durationMs": 115, "f1": 300, "f2": 870,  "f3": 2240, "bw1": 70, "bw2": 100, "bw3": 160, "gain": 0.90 },
+
+    "B":  { "type": "stop", "voiced": true,  "durationMs": 62, "f1": 220, "f2": 850,  "f3": 2100, "bw1": 120, "bw2": 160, "bw3": 220, "burstFreq": 700,  "burstGain": 0.25, "gain": 0.55 },
+    "P":  { "type": "stop", "voiced": false, "durationMs": 72, "f1": 220, "f2": 850,  "f3": 2100, "bw1": 140, "bw2": 180, "bw3": 240, "burstFreq": 900,  "burstGain": 0.42, "gain": 0.40 },
+    "D":  { "type": "stop", "voiced": true,  "durationMs": 58, "f1": 240, "f2": 1700, "f3": 2600, "bw1": 120, "bw2": 160, "bw3": 220, "burstFreq": 2800, "burstGain": 0.28, "gain": 0.55 },
+    "T":  { "type": "stop", "voiced": false, "durationMs": 70, "f1": 240, "f2": 1700, "f3": 2600, "bw1": 140, "bw2": 180, "bw3": 240, "burstFreq": 3400, "burstGain": 0.48, "gain": 0.42 },
+    "G":  { "type": "stop", "voiced": true,  "durationMs": 64, "f1": 230, "f2": 1350, "f3": 2200, "bw1": 120, "bw2": 160, "bw3": 220, "burstFreq": 1800, "burstGain": 0.28, "gain": 0.55 },
+    "K":  { "type": "stop", "voiced": false, "durationMs": 74, "f1": 230, "f2": 1350, "f3": 2200, "bw1": 140, "bw2": 180, "bw3": 240, "burstFreq": 2100, "burstGain": 0.46, "gain": 0.42 },
+
+    "CH": { "type": "affricate", "voiced": false, "durationMs": 95, "f1": 300, "f2": 2000, "f3": 2800, "bw1": 140, "bw2": 200, "bw3": 280, "fricFreq": 3200, "fricBw": 1100, "gain": 0.48 },
+    "JH": { "type": "affricate", "voiced": true,  "durationMs": 88, "f1": 300, "f2": 2000, "f3": 2800, "bw1": 130, "bw2": 180, "bw3": 260, "fricFreq": 2900, "fricBw": 1000, "gain": 0.55 },
+
+    "F":  { "type": "fricative", "voiced": false, "durationMs": 88, "f1": 320, "f2": 1200, "f3": 2200, "bw1": 180, "bw2": 240, "bw3": 300, "fricFreq": 4200, "fricBw": 1800, "gain": 0.30 },
+    "V":  { "type": "fricative", "voiced": true,  "durationMs": 72, "f1": 300, "f2": 1200, "f3": 2200, "bw1": 150, "bw2": 200, "bw3": 260, "fricFreq": 3600, "fricBw": 1500, "gain": 0.52 },
+    "TH": { "type": "fricative", "voiced": false, "durationMs": 86, "f1": 320, "f2": 1550, "f3": 2500, "bw1": 180, "bw2": 240, "bw3": 300, "fricFreq": 4500, "fricBw": 1900, "gain": 0.28 },
+    "DH": { "type": "fricative", "voiced": true,  "durationMs": 62, "f1": 300, "f2": 1550, "f3": 2500, "bw1": 150, "bw2": 200, "bw3": 260, "fricFreq": 3700, "fricBw": 1600, "gain": 0.54 },
+    "S":  { "type": "fricative", "voiced": false, "durationMs": 96, "f1": 300, "f2": 1800, "f3": 2800, "bw1": 180, "bw2": 250, "bw3": 320, "fricFreq": 5600, "fricBw": 1400, "gain": 0.44 },
+    "Z":  { "type": "fricative", "voiced": true,  "durationMs": 80, "f1": 280, "f2": 1800, "f3": 2800, "bw1": 150, "bw2": 210, "bw3": 280, "fricFreq": 5000, "fricBw": 1300, "gain": 0.56 },
+    "SH": { "type": "fricative", "voiced": false, "durationMs": 98, "f1": 300, "f2": 2000, "f3": 2700, "bw1": 180, "bw2": 240, "bw3": 300, "fricFreq": 3100, "fricBw": 1100, "gain": 0.45 },
+    "ZH": { "type": "fricative", "voiced": true,  "durationMs": 82, "f1": 280, "f2": 2000, "f3": 2700, "bw1": 150, "bw2": 200, "bw3": 260, "fricFreq": 2800, "fricBw": 1000, "gain": 0.55 },
+    "HH": { "type": "fricative", "voiced": false, "durationMs": 68, "f1": 500, "f2": 1500, "f3": 2500, "bw1": 220, "bw2": 300, "bw3": 380, "fricFreq": 1600, "fricBw": 1400, "gain": 0.28 },
+
+    "M":  { "type": "nasal", "voiced": true, "durationMs": 72, "f1": 280, "f2": 1050, "f3": 2200, "bw1": 90, "bw2": 160, "bw3": 220, "gain": 0.68 },
+    "N":  { "type": "nasal", "voiced": true, "durationMs": 68, "f1": 280, "f2": 1480, "f3": 2480, "bw1": 90, "bw2": 160, "bw3": 220, "gain": 0.68 },
+    "NG": { "type": "nasal", "voiced": true, "durationMs": 76, "f1": 280, "f2": 1250, "f3": 2300, "bw1": 95, "bw2": 170, "bw3": 230, "gain": 0.66 },
+
+    "L":  { "type": "liquid", "voiced": true, "durationMs": 72, "f1": 360, "f2": 1080, "f3": 2650, "bw1": 80, "bw2": 120, "bw3": 190, "gain": 0.78 },
+    "R":  { "type": "liquid", "voiced": true, "durationMs": 70, "f1": 420, "f2": 1280, "f3": 1650, "bw1": 80, "bw2": 120, "bw3": 160, "gain": 0.78 },
+    "W":  { "type": "glide",  "voiced": true, "durationMs": 68, "f1": 310, "f2": 720,  "f3": 2200, "bw1": 75, "bw2": 110, "bw3": 170, "gain": 0.76 },
+    "Y":  { "type": "glide",  "voiced": true, "durationMs": 66, "f1": 290, "f2": 2220, "f3": 2920, "bw1": 75, "bw2": 110, "bw3": 175, "gain": 0.76 },
+
+    "PAU": { "type": "silence", "voiced": false, "durationMs": 140, "f1": 0, "f2": 0, "f3": 0, "bw1": 0, "bw2": 0, "bw3": 0, "gain": 0.0 },
+    "BR":  { "type": "breath",  "voiced": false, "durationMs": 110, "f1": 600, "f2": 1500, "f3": 2500, "bw1": 300, "bw2": 400, "bw3": 500, "fricFreq": 1400, "fricBw": 1200, "gain": 0.04 }
+  }
+}

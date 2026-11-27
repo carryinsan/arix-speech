@@ -1,0 +1,24 @@
+{
+  "id": "indian-female",
+  "name": "Arix Female \u2013 Indian",
+  "accent": "Indian-accented English",
+  "gender": "female",
+  "baseF0Hz": 212,
+  "f0RangeHz": [
+    155,
+    325
+  ],
+  "vocalTractScale": 1.15,
+  "spectralTilt": -0.1,
+  "breathiness": 0.11,
+  "rhoticity": 0.65,
+  "path": "voices/indian-female/voice.json",
+  "unitsIndexPath": "voices/indian-female/units-index.json",
+  "licensePath": "voices/indian-female/LICENSE-CMU-ARCTIC.txt",
+  "corpusTarget": "CMU ARCTIC (axb / slt compatible)",
+  "enabled": true,
+  "sampleRate": 22050,
+  "unitsChecksumSha256": "e3e726f8cd5c22261085a35b87fe7d0acab8a7896317b31592ea7980dbfb6a34",
+  "unitCount": 195,
+  "hasExternalCorpus": false
+}

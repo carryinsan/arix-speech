@@ -1,0 +1,32 @@
+{
+  "emojis": {
+    "😀": "grinning face",
+    "😃": "smiling face",
+    "😄": "happy face",
+    "😂": "laughing",
+    "😊": "warm smile",
+    "😍": "heart eyes",
+    "🤔": "thinking",
+    "😮": "surprised",
+    "😢": "crying",
+    "😡": "angry",
+    "🎉": "celebration",
+    "🔥": "fire",
+    "❤️": "heart",
+    "👍": "thumbs up",
+    "👎": "thumbs down",
+    "👏": "applause",
+    "🙏": "thank you",
+    "✨": "sparkles",
+    "🚀": "rocket",
+    "💡": "idea",
+    "⚠️": "warning",
+    "✅": "check mark",
+    "❌": "cross mark",
+    "🎵": "music note",
+    "🎙️": "microphone",
+    "🎧": "headphones",
+    "🔊": "speaker",
+    "📢": "announcement"
+  }
+}

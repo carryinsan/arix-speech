@@ -1,0 +1,24 @@
+{
+  "id": "american-male",
+  "name": "Arix Male \u2013 American",
+  "accent": "American English",
+  "gender": "male",
+  "baseF0Hz": 112,
+  "f0RangeHz": [
+    78,
+    175
+  ],
+  "vocalTractScale": 0.96,
+  "spectralTilt": -0.22,
+  "breathiness": 0.05,
+  "rhoticity": 0.95,
+  "path": "voices/american-male/voice.json",
+  "unitsIndexPath": "voices/american-male/units-index.json",
+  "licensePath": "voices/american-male/LICENSE-CMU-ARCTIC.txt",
+  "corpusTarget": "CMU ARCTIC (bdl / rms compatible)",
+  "enabled": true,
+  "sampleRate": 22050,
+  "unitsChecksumSha256": "615b3e01ee296db217a9b59b5612edef05b5374a6bc26f88c4a572510411e71d",
+  "unitCount": 195,
+  "hasExternalCorpus": false
+}

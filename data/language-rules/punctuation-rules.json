@@ -1,0 +1,22 @@
+{
+  "punctuation": {
+    ".":  { "pauseMs": 320, "contour": "final-fall", "energyDelta": -0.05 },
+    "!":  { "pauseMs": 340, "contour": "exclamation", "energyDelta": 0.14 },
+    "!!": { "pauseMs": 370, "contour": "exclamation-strong", "energyDelta": 0.18 },
+    "!!!":{ "pauseMs": 400, "contour": "exclamation-peak", "energyDelta": 0.20 },
+    "?":  { "pauseMs": 340, "contour": "question-rise", "energyDelta": 0.06 },
+    "?!": { "pauseMs": 380, "contour": "excited-question", "energyDelta": 0.16 },
+    "!?": { "pauseMs": 380, "contour": "excited-question", "energyDelta": 0.16 },
+    "...":{ "pauseMs": 480, "contour": "hesitation-trail", "energyDelta": -0.08 },
+    ",":  { "pauseMs": 165, "contour": "continuation-rise", "energyDelta": 0.0 },
+    ";":  { "pauseMs": 240, "contour": "clause-hold", "energyDelta": -0.02 },
+    ":":  { "pauseMs": 260, "contour": "anticipation", "energyDelta": 0.03 },
+    "—":  { "pauseMs": 230, "contour": "parenthetical-shift", "energyDelta": 0.02 },
+    "--": { "pauseMs": 230, "contour": "parenthetical-shift", "energyDelta": 0.02 }
+  },
+  "paragraphPauseMs": 580,
+  "headingPauseMs": 520,
+  "dialoguePitchShiftSemitones": 0.55,
+  "parentheticalPitchShiftSemitones": -0.75,
+  "parentheticalSpeedMultiplier": 1.07
+}

@@ -1,0 +1,73 @@
+{
+  "version": "1.0.0",
+  "schema": "arix-voice-manifest-v1",
+  "voices": [
+    {
+      "id": "indian-male",
+      "name": "Arix Male – Indian",
+      "accent": "Indian-accented English",
+      "gender": "male",
+      "baseF0Hz": 118,
+      "f0RangeHz": [82, 185],
+      "vocalTractScale": 0.98,
+      "spectralTilt": -0.18,
+      "breathiness": 0.06,
+      "rhoticity": 0.65,
+      "path": "voices/indian-male/voice.json",
+      "unitsIndexPath": "voices/indian-male/units-index.json",
+      "licensePath": "voices/indian-male/LICENSE-CMU-ARCTIC.txt",
+      "corpusTarget": "CMU ARCTIC (ksp / rms compatible)",
+      "enabled": true
+    },
+    {
+      "id": "indian-female",
+      "name": "Arix Female – Indian",
+      "accent": "Indian-accented English",
+      "gender": "female",
+      "baseF0Hz": 212,
+      "f0RangeHz": [155, 325],
+      "vocalTractScale": 1.15,
+      "spectralTilt": -0.10,
+      "breathiness": 0.11,
+      "rhoticity": 0.65,
+      "path": "voices/indian-female/voice.json",
+      "unitsIndexPath": "voices/indian-female/units-index.json",
+      "licensePath": "voices/indian-female/LICENSE-CMU-ARCTIC.txt",
+      "corpusTarget": "CMU ARCTIC (axb / slt compatible)",
+      "enabled": true
+    },
+    {
+      "id": "american-male",
+      "name": "Arix Male – American",
+      "accent": "American English",
+      "gender": "male",
+      "baseF0Hz": 112,
+      "f0RangeHz": [78, 175],
+      "vocalTractScale": 0.96,
+      "spectralTilt": -0.22,
+      "breathiness": 0.05,
+      "rhoticity": 0.95,
+      "path": "voices/american-male/voice.json",
+      "unitsIndexPath": "voices/american-male/units-index.json",
+      "licensePath": "voices/american-male/LICENSE-CMU-ARCTIC.txt",
+      "corpusTarget": "CMU ARCTIC (bdl / rms compatible)",
+      "enabled": true
+    },
+    {
+      "id": "american-female",
+      "name": "Arix Female – American",
+      "accent": "American English",
+      "gender": "female",
+      "baseF0Hz": 204,
+      "f0RangeHz": [150, 315],
+      "vocalTractScale": 1.16,
+      "spectralTilt": -0.12,
+      "breathiness": 0.12,
+      "rhoticity": 0.95,
+      "path": "voices/american-female/voice.json",
+      "unitsIndexPath": "voices/american-female/units-index.json",
+      "corpusTarget": "CMU ARCTIC (slt / clb compatible)",
+      "enabled": true
+    }
+  ]
+}

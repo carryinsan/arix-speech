@@ -1,0 +1,24 @@
+{
+  "id": "indian-male",
+  "name": "Arix Male \u2013 Indian",
+  "accent": "Indian-accented English",
+  "gender": "male",
+  "baseF0Hz": 118,
+  "f0RangeHz": [
+    82,
+    185
+  ],
+  "vocalTractScale": 0.98,
+  "spectralTilt": -0.18,
+  "breathiness": 0.06,
+  "rhoticity": 0.65,
+  "path": "voices/indian-male/voice.json",
+  "unitsIndexPath": "voices/indian-male/units-index.json",
+  "licensePath": "voices/indian-male/LICENSE-CMU-ARCTIC.txt",
+  "corpusTarget": "CMU ARCTIC (ksp / rms compatible)",
+  "enabled": true,
+  "sampleRate": 22050,
+  "unitsChecksumSha256": "1aeb3d32e1fca6894baec1f2593c5f1ee038b3232ca596214e25cc4766f5cce8",
+  "unitCount": 195,
+  "hasExternalCorpus": false
+}

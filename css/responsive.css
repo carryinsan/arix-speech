@@ -1,0 +1,31 @@
+/* ArixTTS — Responsive Breakpoints */
+@media (max-width: 1100px) {
+  .studio-grid {
+    grid-template-columns: 1fr;
+  }
+  .preset-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  .topbar {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 10px 14px;
+    gap: 8px;
+  }
+  .stage-row {
+    grid-template-columns: 28px 1fr;
+  }
+  .controls-grid {
+    grid-template-columns: 1fr;
+  }
+  .player-inner {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .main-workspace {
+    padding: 14px 12px 175px;
+  }
+}

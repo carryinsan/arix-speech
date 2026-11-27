@@ -1,0 +1,63 @@
+/* ArixTTS — ArixPlayer Persistent Transport Dock */
+.player-dock {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 80;
+  background: rgba(11, 15, 23, 0.96);
+  border-top: 1px solid var(--border-subtle);
+  backdrop-filter: blur(12px);
+  padding: 10px 20px;
+}
+
+.player-inner {
+  max-width: 1520px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 16px;
+  align-items: center;
+}
+
+.transport-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.player-center {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.player-time-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11.5px;
+  font-family: var(--font-mono);
+  color: var(--text-secondary);
+}
+
+.player-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.meter-bar {
+  width: 64px;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--bg-elevated);
+  overflow: hidden;
+}
+
+.meter-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--emerald), var(--accent), var(--amber));
+  transition: width 0.06s linear;
+}

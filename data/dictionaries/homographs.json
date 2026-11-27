@@ -1,0 +1,74 @@
+{
+  "homographs": {
+    "read": {
+      "pastContext": ["yesterday", "already", "have", "had", "has", "was", "were", "just", "ever", "never", "been"],
+      "past": ["R", "EH1", "D"],
+      "default": ["R", "IY1", "D"]
+    },
+    "lead": {
+      "nounContext": ["the", "of", "in", "heavy", "toxic", "poisoning", "pipe", "pipes", "paint", "bullet", "metal"],
+      "noun": ["L", "EH1", "D"],
+      "default": ["L", "IY1", "D"]
+    },
+    "live": {
+      "adjContext": ["a", "the", "this", "on", "broadcast", "stream", "show", "music", "concert", "wire", "event", "performance"],
+      "adj": ["L", "AY1", "V"],
+      "default": ["L", "IH1", "V"]
+    },
+    "wind": {
+      "verbContext": ["to", "will", "can", "must", "up", "down", "clock", "watch", "around"],
+      "verb": ["W", "AY1", "N", "D"],
+      "default": ["W", "IH1", "N", "D"]
+    },
+    "tear": {
+      "verbContext": ["to", "will", "can", "apart", "down", "up", "off", "paper", "cloth"],
+      "verb": ["T", "EH1", "R"],
+      "default": ["T", "IH1", "R"]
+    },
+    "close": {
+      "adjContext": ["so", "very", "too", "pretty", "quite", "how", "friend", "call", "range", "by", "to"],
+      "adj": ["K", "L", "OW1", "S"],
+      "default": ["K", "L", "OW1", "Z"]
+    },
+    "record": {
+      "verbContext": ["to", "will", "can", "let", "please", "did", "not", "we", "you", "they", "i"],
+      "verb": ["R", "IH0", "K", "AO1", "R", "D"],
+      "default": ["R", "EH1", "K", "ER0", "D"]
+    },
+    "present": {
+      "verbContext": ["to", "will", "can", "we", "they", "i", "you", "now"],
+      "verb": ["P", "R", "IH0", "Z", "EH1", "N", "T"],
+      "default": ["P", "R", "EH1", "Z", "AH0", "N", "T"]
+    },
+    "project": {
+      "verbContext": ["to", "will", "can", "we", "they", "onto", "voice"],
+      "verb": ["P", "R", "AH0", "JH", "EH1", "K", "T"],
+      "default": ["P", "R", "AA1", "JH", "EH0", "K", "T"]
+    },
+    "minute": {
+      "adjContext": ["very", "so", "too", "extremely", "most", "detail", "details", "amount"],
+      "adj": ["M", "AY0", "N", "UW1", "T"],
+      "default": ["M", "IH1", "N", "AH0", "T"]
+    },
+    "bow": {
+      "nounContext": ["arrow", "ribbon", "tie", "violin", "hair", "and"],
+      "noun": ["B", "OW1"],
+      "default": ["B", "AW1"]
+    },
+    "desert": {
+      "verbContext": ["to", "will", "not", "never", "did", "him", "her", "them", "post"],
+      "verb": ["D", "IH0", "Z", "ER1", "T"],
+      "default": ["D", "EH1", "Z", "ER0", "T"]
+    },
+    "object": {
+      "verbContext": ["to", "will", "i", "we", "they", "strongly"],
+      "verb": ["AH0", "B", "JH", "EH1", "K", "T"],
+      "default": ["AA1", "B", "JH", "EH0", "K", "T"]
+    },
+    "content": {
+      "adjContext": ["am", "is", "are", "was", "were", "feel", "very", "quite", "with"],
+      "adj": ["K", "AH0", "N", "T", "EH1", "N", "T"],
+      "default": ["K", "AA1", "N", "T", "EH0", "N", "T"]
+    }
+  }
+}

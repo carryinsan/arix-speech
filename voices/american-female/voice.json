@@ -1,0 +1,23 @@
+{
+  "id": "american-female",
+  "name": "Arix Female \u2013 American",
+  "accent": "American English",
+  "gender": "female",
+  "baseF0Hz": 204,
+  "f0RangeHz": [
+    150,
+    315
+  ],
+  "vocalTractScale": 1.16,
+  "spectralTilt": -0.12,
+  "breathiness": 0.12,
+  "rhoticity": 0.95,
+  "path": "voices/american-female/voice.json",
+  "unitsIndexPath": "voices/american-female/units-index.json",
+  "corpusTarget": "CMU ARCTIC (slt / clb compatible)",
+  "enabled": true,
+  "sampleRate": 22050,
+  "unitsChecksumSha256": "6fcbeebaf83e4301936f48aae3722eba45cc44950a4600a3658489557abc1e71",
+  "unitCount": 195,
+  "hasExternalCorpus": false
+}

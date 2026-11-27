@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0f17">
+  <title>ArixTTS — The Independent Voice Engine</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./css/design-system.css">
+  <link rel="stylesheet" href="./css/dashboard.css">
+  <link rel="stylesheet" href="./css/editor.css">
+  <link rel="stylesheet" href="./css/voice-studio.css">
+  <link rel="stylesheet" href="./css/player.css">
+  <link rel="stylesheet" href="./css/timeline.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">A</div>
+        <div>
+          <div class="brand-title">ArixTTS</div>
+          <div class="brand-sub">Give every word a personality · 100% Local · Non-AI</div>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" aria-label="Workspace Navigation">
+        <button class="nav-tab active" data-route="studio" type="button">ArixStudio</button>
+        <button class="nav-tab" data-route="voices" type="button">Voice Library</button>
+        <button class="nav-tab" data-route="dictionary" type="button">Pronunciation</button>
+        <button class="nav-tab" data-route="projects" type="button">ArixMemory</button>
+        <button class="nav-tab" data-route="export" type="button">ArixExport</button>
+      </nav>
+
+      <div class="topbar-meta">
+        <span class="badge badge-ok" id="engine-status">Booting ArixVox...</span>
+      </div>
+    </header>
+
+    <main class="main-workspace">
+      <!-- STUDIO VIEW -->
+      <section class="view-panel active" id="view-studio">
+        <div class="studio-grid">
+          <!-- Left column: Editor, Waveform, ArixStage -->
+          <div style="display:flex;flex-direction:column;gap:16px;">
+            <div class="card">
+              <div class="card-header">
+                <input id="project-title" class="input" style="max-width:300px;font-weight:600;" value="ArixTTS Showcase Project" aria-label="Project title">
+                <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                  <select id="quick-voice-select" class="select" style="width:auto;" aria-label="Active voice"></select>
+                  <button id="btn-save-project" class="btn" type="button">Save Project</button>
+                  <button id="btn-synthesize" class="btn btn-primary" type="button">Synthesize Speech</button>
+                  <button id="btn-cancel" class="btn btn-danger" type="button" disabled>Cancel</button>
+                </div>
+              </div>
+
+              <div class="editor-toolbar">
+                <button id="btn-ins-pause" class="btn btn-sm" type="button">+ Pause (400ms)</button>
+                <button id="btn-ins-breath" class="btn btn-sm" type="button">+ Breath</button>
+                <button id="btn-ins-emphasis" class="btn btn-sm" type="button">*Emphasis*</button>
+                <button id="btn-ins-phoneme" class="btn btn-sm" type="button">[Word]{Phonemes}</button>
+                <button id="btn-trim-silence" class="btn btn-sm" type="button">Trim Silence</button>
+                <button id="btn-save-ab" class="btn btn-sm" type="button">Save Take A</button>
+                <button id="btn-play-ab" class="btn btn-sm" type="button" disabled>Play Take A (A/B)</button>
+              </div>
+
+              <textarea id="script-input" class="script-textarea" placeholder="Type or paste your script here..."></textarea>
+
+              <div class="editor-stats">
+                <span id="editor-stats-text">0 words · 0 sentences</span>
+                <span>Zero Cloud · Zero External APIs</span>
+              </div>
+
+              <details style="margin-top:8px;">
+                <summary class="muted" style="cursor:pointer;">ArixText Normalized Preview</summary>
+                <div id="normalized-preview" class="muted" style="margin-top:6px;padding:8px;background:var(--bg-input);border-radius:6px;font-family:var(--font-mono);"></div>
+              </details>
+            </div>
+
+            <!-- Waveform & Timeline -->
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title">Waveform &amp; Sentence Timeline</h3>
+                <button id="btn-quick-wav" class="btn btn-sm" type="button">Download WAV</button>
+              </div>
+              <div class="waveform-wrap">
+                <canvas id="waveform-canvas" class="waveform-canvas"></canvas>
+              </div>
+              <div id="timeline-strip" class="timeline-strip"></div>
+            </div>
+
+            <!-- ArixStage -->
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title">ArixStage — Per-Sentence Delivery Director</h3>
+                <span class="muted">Assign different voices &amp; presets per sentence</span>
+              </div>
+              <div id="stage-list" class="stage-list"></div>
+            </div>
+          </div>
+
+          <!-- Right column: ArixPresets, Mixer & 12-Parameter Customization -->
+          <div style="display:flex;flex-direction:column;gap:16px;">
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title">ArixPresets — 12 Voice Personalities</h3>
+                <span class="badge">Deterministic</span>
+              </div>
+              <div id="preset-grid" class="preset-grid"></div>
+
+              <div class="mixer-box">
+                <div style="display:flex;justify-content:space-between;align-items:center;">
+                  <strong style="font-size:12.5px;">Preset Mixer (Live Parameter Interpolation)</strong>
+                  <span id="mix-ratio-label" class="muted">70% / 30%</span>
+                </div>
+                <div class="mixer-row">
+                  <select id="mix-preset-a" class="select" aria-label="Preset A"></select>
+                  <select id="mix-preset-b" class="select" aria-label="Preset B"></select>
+                </div>
+                <input id="mix-ratio" type="range" min="0" max="100" value="70" aria-label="Preset mix percentage">
+                <button id="btn-apply-mix" class="btn btn-sm" type="button">Apply Preset Mix</button>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title">Voice Customization &amp; ArixDSP</h3>
+                <span class="muted">Every control modifies PCM audio</span>
+              </div>
+              <div id="controls-grid" class="controls-grid"></div>
+              <div class="dsp-row">
+                <label class="toggle-label"><input id="toggle-deess" type="checkbox" checked> De-Esser</label>
+                <label class="toggle-label"><input id="toggle-compressor" type="checkbox" checked> Compressor &amp; Limiter</label>
+                <label class="toggle-label"><input id="toggle-normalize" type="checkbox" checked> Auto Normalize</label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VOICE LIBRARY VIEW -->
+      <section class="view-panel" id="view-voices">
+        <div class="card" style="margin-bottom:16px;">
+          <div class="card-header">
+            <h3 class="card-title">Ultimate Voice Library</h3>
+            <span class="muted">SHA-256 Verified Unit Indexes</span>
+          </div>
+          <div id="voice-library-grid" class="voice-grid"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title">Import Licensed CMU ARCTIC Speaker Corpus (.wav + .lab)</h3>
+            <span class="badge">Optional Human Corpus Upgrade</span>
+          </div>
+          <p class="muted" style="margin-top:0;">
+            Out of the box, ArixTTS synthesizes locally using its built-in deterministic acoustic unit banks. To bind real human recordings from the permissively licensed CMU ARCTIC speech corpus (e.g., <code>cmu_us_ksp_arctic</code>, <code>cmu_us_axb_arctic</code>, <code>cmu_us_bdl_arctic</code>, <code>cmu_us_slt_arctic</code>), select matching <code>.wav</code> and <code>.lab</code> files below to index them directly into the browser's unit selector.
+          </p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+            <select id="import-voice-target" class="select" style="max-width:240px;"></select>
+            <input id="arctic-files" type="file" multiple accept=".wav,.lab" class="input" style="max-width:340px;">
+            <button id="btn-import-arctic" class="btn btn-primary" type="button">Index CMU ARCTIC Files</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRONUNCIATION DICTIONARY VIEW -->
+      <section class="view-panel" id="view-dictionary">
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title">Custom Pronunciation Dictionary &amp; Phoneme Editor</h3>
+            <span class="muted">Use plain words or /ARPAbet/ phonemes</span>
+          </div>
+          <div class="dict-row">
+            <input id="dict-word" class="input" placeholder="Word (e.g. arixtts)">
+            <input id="dict-val" class="input" placeholder="Replacement text or /EH1 R IH0 K S/">
+            <button id="btn-add-dict" class="btn btn-primary" type="button">Add Entry</button>
+          </div>
+          <div id="dict-list" style="margin-top:12px;"></div>
+        </div>
+      </section>
+
+      <!-- PROJECTS / ARIXMEMORY VIEW -->
+      <section class="view-panel" id="view-projects">
+        <div class="card" style="margin-bottom:16px;">
+          <div class="card-header">
+            <h3 class="card-title">ArixMemory — Local Workspace</h3>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button id="btn-export-backup" class="btn btn-sm" type="button">Export Config Backup</button>
+              <button id="btn-clear-storage" class="btn btn-sm btn-danger" type="button">Clear All Data</button>
+            </div>
+          </div>
+          <div id="storage-meter" class="muted">Checking local IndexedDB storage...</div>
+        </div>
+        <div id="projects-grid" class="projects-grid"></div>
+      </section>
+
+      <!-- EXPORT VIEW -->
+      <section class="view-panel" id="view-export">
+        <div class="card">
+          <div class="card-header">
+            <h3 class="card-title">ArixExport — Professional WAV PCM Output</h3>
+            <span class="badge">RIFF/WAVE + LIST/INFO Metadata</span>
+          </div>
+          <div class="controls-grid" style="max-width:680px;margin-bottom:16px;">
+            <div>
+              <label class="muted">Sample Rate</label>
+              <select id="export-rate" class="select">
+                <option value="16000">16,000 Hz</option>
+                <option value="22050" selected>22,050 Hz (Native)</option>
+                <option value="44100">44,100 Hz (CD Quality)</option>
+                <option value="48000">48,000 Hz (Broadcast)</option>
+              </select>
+            </div>
+            <div>
+              <label class="muted">Bit Depth</label>
+              <select id="export-depth" class="select">
+                <option value="16" selected>16-bit PCM</option>
+                <option value="24">24-bit PCM</option>
+                <option value="32">32-bit IEEE Float</option>
+              </select>
+            </div>
+            <div>
+              <label class="muted">Channels</label>
+              <select id="export-channels" class="select">
+                <option value="1" selected>Mono (1 ch)</option>
+                <option value="2">Stereo (2 ch)</option>
+              </select>
+            </div>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <button id="btn-export-wav" class="btn btn-primary" type="button">Export Full WAV</button>
+            <button id="btn-export-segments" class="btn" type="button">Export Individual Sentence WAVs</button>
+            <button id="btn-export-transcript" class="btn" type="button">Export Normalized Transcript (.txt)</button>
+            <button id="btn-export-preset" class="btn" type="button">Export Current Preset (.json)</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ARIXPLAYER PERSISTENT DOCK -->
+    <footer class="player-dock">
+      <div class="player-inner">
+        <div class="transport-controls">
+          <button id="btn-prev-sent" class="btn btn-sm" type="button" title="Previous Sentence">Prev</button>
+          <button id="btn-back-5" class="btn btn-sm" type="button" title="Skip -5s">-5s</button>
+          <button id="btn-play" class="btn btn-primary btn-sm" type="button">Play</button>
+          <button id="btn-fwd-5" class="btn btn-sm" type="button" title="Skip +5s">+5s</button>
+          <button id="btn-next-sent" class="btn btn-sm" type="button" title="Next Sentence">Next</button>
+        </div>
+
+        <div class="player-center">
+          <div class="player-time-row">
+            <span id="time-current">0:00.0</span>
+            <span>Web Audio + AudioWorklet · Space to Play/Pause</span>
+            <span id="time-total">0:00.0</span>
+          </div>
+        </div>
+
+        <div class="player-right">
+          <div class="meter-bar" title="Live RMS Level"><div id="meter-fill" class="meter-fill"></div></div>
+          <select id="player-rate" class="select" style="width:auto;padding:4px 6px;" title="Playback Speed">
+            <option value="0.75">0.75×</option>
+            <option value="1" selected>1.0×</option>
+            <option value="1.25">1.25×</option>
+            <option value="1.5">1.5×</option>
+          </select>
+          <select id="player-repeat" class="select" style="width:auto;padding:4px 6px;" title="Repeat Mode">
+            <option value="off" selected>No Repeat</option>
+            <option value="sentence">Repeat Sentence</option>
+            <option value="all">Repeat All</option>
+          </select>
+          <input id="player-volume" type="range" min="0" max="1.2" step="0.05" value="0.9" style="width:82px;" title="Volume">
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

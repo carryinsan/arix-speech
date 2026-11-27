@@ -1,0 +1,233 @@
+{
+  "version": "1.0.0",
+  "presets": {
+    "warm-human": {
+      "id": "warm-human",
+      "name": "Warm & Human",
+      "description": "Gentle, measured, warmer tone",
+      "params": {
+        "pitch": -0.6,
+        "speed": 0.96,
+        "warmth": 0.78,
+        "brightness": 0.42,
+        "resonance": 0.62,
+        "energy": 0.52,
+        "expressiveness": 0.64,
+        "pauses": 0.58,
+        "emphasis": 0.50,
+        "loudness": 0.76,
+        "intonationRange": 0.58,
+        "sentenceRhythm": 0.54
+      }
+    },
+    "storyteller": {
+      "id": "storyteller",
+      "name": "Storyteller",
+      "description": "Dynamic pacing and expressive phrases",
+      "params": {
+        "pitch": 0.2,
+        "speed": 0.95,
+        "warmth": 0.68,
+        "brightness": 0.56,
+        "resonance": 0.58,
+        "energy": 0.68,
+        "expressiveness": 0.88,
+        "pauses": 0.70,
+        "emphasis": 0.78,
+        "loudness": 0.80,
+        "intonationRange": 0.84,
+        "sentenceRhythm": 0.74
+      }
+    },
+    "excitement": {
+      "id": "excitement",
+      "name": "Excitement",
+      "description": "High-energy intonation and emphasis",
+      "params": {
+        "pitch": 2.1,
+        "speed": 1.14,
+        "warmth": 0.48,
+        "brightness": 0.78,
+        "resonance": 0.60,
+        "energy": 0.94,
+        "expressiveness": 0.95,
+        "pauses": 0.34,
+        "emphasis": 0.92,
+        "loudness": 0.90,
+        "intonationRange": 0.92,
+        "sentenceRhythm": 0.90
+      }
+    },
+    "professional": {
+      "id": "professional",
+      "name": "Professional",
+      "description": "Clear and controlled delivery",
+      "params": {
+        "pitch": 0.0,
+        "speed": 1.02,
+        "warmth": 0.52,
+        "brightness": 0.64,
+        "resonance": 0.56,
+        "energy": 0.60,
+        "expressiveness": 0.46,
+        "pauses": 0.48,
+        "emphasis": 0.54,
+        "loudness": 0.80,
+        "intonationRange": 0.48,
+        "sentenceRhythm": 0.50
+      }
+    },
+    "calm": {
+      "id": "calm",
+      "name": "Calm",
+      "description": "Slower rhythm and gentle dynamics",
+      "params": {
+        "pitch": -1.1,
+        "speed": 0.86,
+        "warmth": 0.76,
+        "brightness": 0.36,
+        "resonance": 0.55,
+        "energy": 0.32,
+        "expressiveness": 0.40,
+        "pauses": 0.76,
+        "emphasis": 0.34,
+        "loudness": 0.68,
+        "intonationRange": 0.38,
+        "sentenceRhythm": 0.34
+      }
+    },
+    "cinematic": {
+      "id": "cinematic",
+      "name": "Cinematic",
+      "description": "Pronounced pauses and dramatic emphasis",
+      "params": {
+        "pitch": -2.2,
+        "speed": 0.84,
+        "warmth": 0.82,
+        "brightness": 0.48,
+        "resonance": 0.86,
+        "energy": 0.74,
+        "expressiveness": 0.86,
+        "pauses": 0.92,
+        "emphasis": 0.88,
+        "loudness": 0.86,
+        "intonationRange": 0.76,
+        "sentenceRhythm": 0.44
+      }
+    },
+    "newsreader": {
+      "id": "newsreader",
+      "name": "Newsreader",
+      "description": "Consistent broadcast pacing",
+      "params": {
+        "pitch": 0.3,
+        "speed": 1.08,
+        "warmth": 0.50,
+        "brightness": 0.72,
+        "resonance": 0.64,
+        "energy": 0.70,
+        "expressiveness": 0.42,
+        "pauses": 0.40,
+        "emphasis": 0.62,
+        "loudness": 0.84,
+        "intonationRange": 0.46,
+        "sentenceRhythm": 0.62
+      }
+    },
+    "friendly": {
+      "id": "friendly",
+      "name": "Friendly",
+      "description": "Approachable, lighter delivery",
+      "params": {
+        "pitch": 1.0,
+        "speed": 1.04,
+        "warmth": 0.66,
+        "brightness": 0.66,
+        "resonance": 0.50,
+        "energy": 0.72,
+        "expressiveness": 0.74,
+        "pauses": 0.46,
+        "emphasis": 0.60,
+        "loudness": 0.78,
+        "intonationRange": 0.72,
+        "sentenceRhythm": 0.72
+      }
+    },
+    "confident": {
+      "id": "confident",
+      "name": "Confident",
+      "description": "Firm phrasing and emphasis",
+      "params": {
+        "pitch": -0.9,
+        "speed": 1.00,
+        "warmth": 0.60,
+        "brightness": 0.62,
+        "resonance": 0.74,
+        "energy": 0.78,
+        "expressiveness": 0.66,
+        "pauses": 0.54,
+        "emphasis": 0.82,
+        "loudness": 0.86,
+        "intonationRange": 0.62,
+        "sentenceRhythm": 0.60
+      }
+    },
+    "teacher": {
+      "id": "teacher",
+      "name": "Teacher",
+      "description": "Measured educational delivery",
+      "params": {
+        "pitch": 0.4,
+        "speed": 0.92,
+        "warmth": 0.62,
+        "brightness": 0.60,
+        "resonance": 0.54,
+        "energy": 0.62,
+        "expressiveness": 0.68,
+        "pauses": 0.66,
+        "emphasis": 0.74,
+        "loudness": 0.78,
+        "intonationRange": 0.68,
+        "sentenceRhythm": 0.52
+      }
+    },
+    "gentle": {
+      "id": "gentle",
+      "name": "Gentle",
+      "description": "Soft intensity and relaxed pacing",
+      "params": {
+        "pitch": 0.6,
+        "speed": 0.88,
+        "warmth": 0.80,
+        "brightness": 0.34,
+        "resonance": 0.46,
+        "energy": 0.28,
+        "expressiveness": 0.48,
+        "pauses": 0.72,
+        "emphasis": 0.30,
+        "loudness": 0.64,
+        "intonationRange": 0.44,
+        "sentenceRhythm": 0.38
+      }
+    },
+    "audiobook": {
+      "id": "audiobook",
+      "name": "Audiobook",
+      "description": "Long-form listening rhythm",
+      "params": {
+        "pitch": -0.4,
+        "speed": 0.94,
+        "warmth": 0.72,
+        "brightness": 0.50,
+        "resonance": 0.60,
+        "energy": 0.56,
+        "expressiveness": 0.72,
+        "pauses": 0.64,
+        "emphasis": 0.62,
+        "loudness": 0.76,
+        "intonationRange": 0.66,
+        "sentenceRhythm": 0.56
+      }
+    }
+  }
+}
